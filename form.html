@@ -1,0 +1,339 @@
+
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Yadu Traders - Customer Enquiry Form</title>
+
+<style>
+*{box-sizing:border-box}
+body{
+    margin:0;
+    padding:20px 12px;
+    background:#f1f2f4;
+    font-family:Arial,"Noto Sans Devanagari",sans-serif;
+    color:#222;
+}
+.header{
+    background:#c90016;
+    color:white;
+    text-align:center;
+    padding:25px 12px;
+    border-radius:12px 12px 0 0;
+}
+.header h1{margin:0;font-size:28px}
+.header p{margin:8px 0 0}
+.container{
+    max-width:720px;
+    margin:auto;
+    background:white;
+    border-radius:12px;
+    box-shadow:0 3px 15px #0002;
+    overflow:hidden;
+}
+form{padding:22px}
+.field{margin-bottom:17px}
+label{
+    display:block;
+    font-weight:bold;
+    margin-bottom:7px;
+}
+input,select,textarea{
+    width:100%;
+    padding:12px;
+    border:1px solid #ccc;
+    border-radius:7px;
+    font-size:15px;
+    background:white;
+}
+textarea{min-height:100px;resize:vertical}
+input:focus,select:focus,textarea:focus{
+    outline:none;
+    border-color:#c90016;
+}
+.radio-box{
+    border:1px solid #ddd;
+    padding:13px;
+    border-radius:8px;
+    margin-bottom:10px;
+}
+.radio-box label{
+    display:flex;
+    align-items:center;
+    gap:10px;
+    margin:0;
+    cursor:pointer;
+}
+.radio-box input{width:auto}
+button{
+    width:100%;
+    padding:15px;
+    border:0;
+    border-radius:8px;
+    background:#168b38;
+    color:white;
+    font-size:17px;
+    font-weight:bold;
+    cursor:pointer;
+}
+button:hover{background:#106e2b}
+.note{
+    background:#fff5e5;
+    padding:12px;
+    border-radius:7px;
+    font-size:13px;
+    line-height:1.6;
+}
+.footer{
+    background:#222;
+    color:white;
+    text-align:center;
+    padding:15px;
+    font-size:13px;
+}
+</style>
+</head>
+
+<body>
+<div class="container">
+
+<div class="header">
+    <h1>Yadu Traders</h1>
+    <p>आयशर का वादा उम्मीद से ज्यादा</p>
+    <p>Authorized Eicher Tractor Dealer | Aonla | Meerganj</p>
+</div>
+
+<form id="enquiryForm">
+
+<div class="field">
+<label>ग्राहक का नाम / Customer Name *</label>
+<input type="text" id="customerName" required placeholder="अपना नाम लिखें">
+</div>
+
+<div class="field">
+<label>मोबाइल नंबर / Mobile Number *</label>
+<input type="tel" id="customerPhone" required
+pattern="[6-9][0-9]{9}" maxlength="10"
+placeholder="10 अंकों का मोबाइल नंबर">
+</div>
+
+<div class="field">
+<label>ईमेल / Email Address *</label>
+<input type="email" id="customerEmail" required
+placeholder="आपका Email Address">
+</div>
+
+<div class="field">
+<label>तहसील चुनें / Select Tehsil *</label>
+<select id="tehsil" required>
+<option value="">-- तहसील चुनें --</option>
+<option value="आंवला">आंवला / Aonla</option>
+<option value="मीरगंज">मीरगंज / Meerganj</option>
+</select>
+</div>
+
+<div class="field">
+<label>गाँव चुनें / Select Village *</label>
+<select id="village" required disabled>
+<option value="">पहले तहसील चुनें</option>
+</select>
+</div>
+
+<div class="field">
+<label>ट्रैक्टर मॉडल / Tractor Model *</label>
+<select id="tractorModel" required>
+<option value="">-- ट्रैक्टर मॉडल चुनें --</option>
+<option>Eicher 188</option>
+<option>Eicher 242</option>
+<option>Eicher 241</option>
+<option>Eicher 380</option>
+<option>Eicher 333</option>
+<option>Eicher 480</option>
+<option>Eicher 485</option>
+<option>Eicher 551</option>
+<option>Eicher 333 Super Plus Prima G3</option>
+<option>Eicher 380 Prima G3 (2WD / 4WD)</option>
+<option>Eicher 450 Prima G3 (2WD / 4WD)</option>
+<option>Eicher 480 Prima G3 (2WD / 4WD)</option>
+<option>Eicher 485 Prima G3 (2WD / 4WD)</option>
+<option>Eicher 551 Super Plus Prima G3 (2WD / 4WD)</option>
+<option>Eicher 557 Prima G3</option>
+<option>Eicher 650 Prima G3 (4WD)</option>
+</select>
+</div>
+
+<div class="field">
+<label>ट्रैक्टर HP / Tractor HP *</label>
+<select id="tractorHP" required>
+<option value="">-- HP चुनें --</option>
+<option>20 HP</option>
+<option>24 HP</option>
+<option>30 HP</option>
+<option>33 HP</option>
+<option>36 HP</option>
+<option>40 HP</option>
+<option>45 HP</option>
+<option>50 HP</option>
+<option>55 HP</option>
+<option>60 HP</option>
+</select>
+</div>
+
+<div class="field">
+<label>ट्रैक्टर की स्थिति / Tractor Condition *</label>
+<select id="condition" required>
+<option value="">-- चुनें --</option>
+<option>New Tractor / नया ट्रैक्टर</option>
+<option>Old Tractor / पुराना ट्रैक्टर</option>
+</select>
+</div>
+
+<div class="field">
+<label>भुगतान का तरीका / Payment Mode *</label>
+<select id="payment" required>
+<option value="">-- चुनें --</option>
+<option>Cash / नकद</option>
+<option>Bank Finance / बैंक फाइनेंस</option>
+</select>
+</div>
+
+<div class="field">
+<label>आपकी Enquiry / Enquiry Type *</label>
+<select id="enquiryType" required>
+<option value="">-- चुनें --</option>
+<option>Tractor Price / ट्रैक्टर की कीमत</option>
+<option>Finance / फाइनेंस</option>
+<option>Spare Parts / स्पेयर पार्ट्स</option>
+<option>Service / सर्विस</option>
+<option>Test Drive / टेस्ट ड्राइव</option>
+<option>Other Enquiry / अन्य जानकारी</option>
+</select>
+</div>
+
+<div class="field">
+<label>अपना सवाल लिखें / Your Message *</label>
+<textarea id="message" required
+placeholder="अपनी जरूरत या सवाल लिखें..."></textarea>
+</div>
+
+<div class="field">
+<label>आप अपनी Enquiry किस माध्यम से भेजना चाहते हैं? *</label>
+
+<div class="radio-box">
+<label>
+<input type="radio" name="sendMethod" value="whatsapp" required>
+WhatsApp से भेजें (+91 9675677255)
+</label>
+</div>
+
+<div class="radio-box">
+<label>
+<input type="radio" name="sendMethod" value="email" required>
+Email से भेजें (yogendrakumaryadav575@gmail.com)
+</label>
+</div>
+</div>
+
+<div class="note">
+ध्यान दें: WhatsApp चुनने पर WhatsApp खुलेगा। Email चुनने पर आपके ईमेल ऐप में संदेश तैयार होगा। Enquiry भेजने के लिए आपको Send बटन दबाना होगा।
+</div>
+
+<br>
+<button type="submit">Send Enquiry / Enquiry भेजें</button>
+
+</form>
+
+<div class="footer">
+© 2026 YADU TRADERS | All rights reserved
+</div>
+</div>
+
+<script>
+const aonlaVillages = `अबादानपुर|अबरा|अहमदनगर उर्फ विशारतगंज|अजमेर|अकदंडी|अखा अहमाली|अखा मुस्तकिल|आलमपुर जाफराबाद|आलमपुर कोट|अलीगंज|अलीनगर|अंबरपुर|अमरोली|आनंदपुर|अंडूपुरा|अंजनी अहमाली|अंजनी मुस्तकिल|अंतपुर|अंतुआ|अनुरुद्धपुर|आंवला ग्रामीण|अराजी बेओधन बुजुर्ग|अराजी मुस्तखर्जा उर्फ करपिया|आसपुर|अतरछेड़ी|औजाणू|औरंगाबाद|अवरा|बचेरा|बढ़रई कुइयां|बगड़पुर|बाहनपुर|बहोड़ा खेड़ा|बजहेड़ा|बाकरगंज|बलई भगवंतपुर|बल्लिया|बल्लिया वीरान|बमियाना|बनारा|बड़ा सिरसा|बरागांव|बराथानपुर|बड़ी खेड़ा|बरसेर सिकंदरपुर|बसंतपुर|बीबनी|बिहारीपुर|बेहटा चौहान|बेहटा जनू|बेओधन बुजुर्ग|बेओधन खुर्द|भगवानपुर|भजनई|भजुईया|भमोरा|भरताना|भीकमपुर|भीमलौर रसूलपुर|भीमपुर|भीमपुर कठौती|भेंटा बुजुर्ग|भेंटा लालूच|भिंडौरा|भोजपुर|भोजपुर रसूलपुर|भूरा|भूरीपुर|बिछुरैया सिरसा|बिडौली|बिहारीपुर|बिहारीपुर जागीर|बिहट|बिलासपुर|बिलौरी|ब्रह्मपुर|चकरपुर|चकरपुर गही|चकरपुर रामनगर|चम्पतपुर|चंदौआ शिवनगर|चंदोवा|चांदपुर|चांदपुर मटकी|चांदपुर याकूबपुर|चंदूपुर|चिगरी वाल किशनपुर|चकरपुर|चुल्हरा|चुरहा नवदिया|दलीपपुर|दलपतपुर|दप्ता श्यामपुर|दरावनगर|दरका|दरुआपुर|दसीपुर|दस्तमपुर|देवचरा|देवी|देवीपुर|देवकोला|देवसरा उर्फ संग्रामपुर|ढका|ढकिया|ढकौरा|धनौरा|धनौरा गौरी|धर्मपुर|धौरैरा अहमाली|धौरैरा मुस्तकिल|धीरपुर|ढिलवारी|दिगोई|फतेहपुर सराथू|फतेहगंज|फिरोजपुर|फुलासी|फुंदापुर उर्फ अटा|गहर्रा|गैनी|गौसपुर|घिलौरा|घुंसी|गिदौली|गोजा खेड़ा|गोठा खंडुआ|गुवरहाई|गुलड़िया अरिल|गुलड़िया भूर|गुलड़िया उपराला|गुलेली|गुरई|गुरगांव अहमाली|गुरगांव मुस्तकिल|गुरवा|हाफिजगंज|हैदरगंज उर्फ अलीगंज|हरदासपुर|हरिरामपुर|हसमपुर|हसनपुर|हाजीपुर|हजरतपुर|हींगनगला|हिम्मतपुर|हिम्मतपुर ताहरपुर|हुसैनपुर वीरान|इफको गांव|इंचौर झूनानगर|इस्लामाबाद|इस्लामनगर उर्फ दलीपपुर|इस्माइलपुर|जगन्नाथपुर|जगमनपुर|जैनपुर कादराबाद|जैतपुर शरीफपुर|जलाल नगर|जमालपुर|जमापुर|जंगबाजपुर|जंगतीरा|झाऊनगला|झिंझरी|जोगीठेर|कचूर डांडी|कचयाना|कैनी शिवनगर|ककरी|काला भोज|कल्लिया|कल्याणपुर|कल्याणपुर हैबतपुर|कमालपुर|कमठेना|कंधारपुर|कंगावां उरला|कंथरी जाफरपुर|करमपुर|करेला|करपिया ब्राह्मण|करपिया खास|करुआताल|कसूमरा|कटका भारत|कटका रमण|कटरोई बुजुर्ग|कटसारी|केदोना|कीरतपुर|कैमुआ|क्योना सदीपुर|क्योना सूरतपुर|केसरपुर|खैलम देहाजागीर|खमरिया डांडी|खंगवा श्याम|खरगपुर|खड़गपुर|खाता वीराना|खटेटा|खेड़ा|खिरिया|खुली|खुसरूपुर|किरातपुर|किशन सिंहपुर|किशनपुर|किशनपुर जैदपुर|किटौना|कोहनी प्रतापपुर|कुड्डा|कुंडरिया इखलासपुर|कुंडरिया फैजुल्लापुर|कुंडरिया खुर्द|कुंवरपुर|कुसारी|लछमीपुर|लहर|लंगुरा|लीलौर बुजुर्ग|लीलौर चाहरम|लीलौर सहसा|लोधीपुर|लोहारी|मदौना उर्फ पटपरागंज|महमूदपुर|महोलिया|माई कीरतपुर|मझौआ|मझगवां|मजनूपुर|मकरंदपुर धाराजीत|मकरंदपुर ताराचंद|मलंगांव|मनौना|मंडोरा|मानपुर|मनपुरा|मानसारामपुर|मऊचंदपुर|मझोवा|मजरा दौलतपुर|मीरपुर चिती उर्फ फुंदननगर|महतिया डांडी|मिलक मझारा|मिलक मानसारामपुर|मिंडोरा|मिर्जापुर|मोहम्मदगंज|मोहम्मदपुर पथरा|मुगलपुर|मुशरफपुर|मुसरहा|मुतलकपुर|नवदिया|नवदिया वीरान|नगरिया सतान|नगरिया वीरान|नगला|नगरिया देहाजब्ती|नकतपुर|नामदारगंज|नौगवां|नौगवां ब्राह्मनान|नौहारा हसनपुर|नौरंगपुर|नवदिया वीरान|नवाबपुरा|निसोई|नितोई|नौगवां ठाकुरान|नूरपुर|नूरपुर बुजुर्ग|पचतौर|पैगा|पखुर्नी|पल्था|पमरई|पांडी|पंडरी|पनवड़िया|परा भौद्दीनपुर|परास|पथरी|पट्टी कुर्की|पिपरिया उपराला|पिपरिया वीरपुर|प्रहलादपुर|पृथ्वीपुर|प्रेमराजपुर|प्यास अहमाली|प्यास मुस्तकिल|प्यास मुस्तकिल टाउन|रफियाबाद|रफियाबाद|रहमानपुर|रहटुइया|रायपुर|राजपुर कलां|राजपुर खुर्द|राजूपुर|रामनगर|रामपुरा भोपत नगर|रामपुर बुजुर्ग|रामपुर कंकर|रामपुरा भूर|रामपुरा खुर्द|रसूला|रौतापुर|रहगांव|रेवती|रुखाड़ा|रूटिया|सादुल्लागंज|सफियाबाद|सहसा|सैदपुर कनी|संग्रामपुर|सराऊ|सरदार नगर|सरेरी|सत्तार नगर|शेखूपुर खालसा|सेंधा|सेंधी|शादीनगर|शाहबाजपुर|शाहबाजपुर|शाहपुर अहमाली|शाहपुर मुस्तकिल|शेखूपुर उर्फ बिहारीपुर|शिवनगर चम्पतपुर|शिवनगर नौगवां|शिवपुरी|सिहोलिया|सिखा|सिकौड़ा|सिकरोड़ा|सिंघा|सिरोही|सिरौली अहमाली|सिरौली मुस्तकिल|सिसौना|सोना|सुल्तानपुर|सुनरासी|सुतैरा|ताड़गंज|ताहा|ताजपुर नवदिया|ताखा उर्फ सुकुटिया|ताखौरा|टांडा|तरनी मल्हूपुरा|तौलाकपुर|तिगाई दत्तनगर|तिगरा खानपुर|टिकुरी|तिरकुनिया|टोडरपुर उर्फ बालापुर|तुमड़िया|उदयभानपुर उर्फ आनंदपुर|उरला|उसैता|वलेई भगवंतपुर|वीरपुरा|वेहटा बुजुर्ग|वेहटाजनूं|विजई नगला|बल्लिया वीरान|यूसुफपुर`;
+
+const meerganjVillages = `अभूपुरा उर्फ जोखनपुर|अगरास|अक्षौरा|अमौर|अंबरपुर|आनंदपुर|असदनगर|असफपुर ऐहतमाली|असफपुर मुस्तकिल|औंध|औरंगाबाद|बफरी अब्दुल नबीपुर|बफरी बुजुर्ग|बगराऊ|बहादुरपुर|बहादुरपुर|बहरोली|बैरमनगर|बाजपुर|बकेनिया बीरपुर|बकेनिया चम्पतपुर|बलेही|बल्ली|बल्लिया|बल्लिया|बलपुरा|बनैया मीरगंज|बरहाईपुर|बसई|बसावनपुर|भगवतीपुर|भमोरा|भटौली नगला|भिटौरा नवगवां उर्फ फतेहगंज|भोलापुर शंखापुर|भूर मड़ौली|भूरासी|बिहारीपुर|बिहारीपुर|बिक्रमपुर|बिलसा|बिसलपुर|बिठम नवगवां|ब्रह्मपुरा|बुजिया जागीर|बुंची|चक गोपालपुर|चकरपुर उर्फ लमकन|चकदाहा भगवतीपुर|चमरोआ|चांदपुर काजियान|चांदपुर जोगियान|चनेहटा|चितौली|चुरई दलपतपुर|दरहा|दौली जवाहर लाल|देलपुर|देवरिया अब्दुल्लागंज|ढकिया|धनेली|धनेटा|धंतिया|धर्मपुर|धर्मपुरा|धौरासुइया|धीमरपट्टी|दिनरा|दियोसास|दिवना|डोंड आलमपुर|दुगीपुर|डूंगरपुर|डुंका|डुंकी|दुर्गापुर|फिरोजपुर ऐहतमाली|फिरोजपुर मुस्तकिल|गहबरा|गणेशपुर|गौंतारा ऐहतमाली|गौंतारा मुस्तकिल|घाटगांव|गोहना|गोकिलपुर|गोला|गोरा लोकनाथपुर ऐहतमाली|गोरा लोकनाथपुर मुस्तकिल|गुगई|गुलड़िया|गुलड़िया|हल्दी कलां|हल्दी खुर्द|हरिरामपुर|हसनपुर|हौंसपुर|हुड़हुरी|जाफरपुर|जगतपुर|जगतपुर काशीराम|जैतपुरा|जालिम नगला|जाम|जटपुरा उर्फ मुगलपुर|जौनैर|जियानगला|जियानगला|जुनहाई ऐहतमाली|जुनहाई मुस्तकिल|कैथोला बेनीराम|कमालपुर|कनूनगला|कपूरपुर|करीमनगर|करमपुर|करुरा भगवानपुर|काशीनाथपुर ऐहतमाली|काशीनाथपुर मुस्तकिल|केरा|केसरपुर|खजुरिया|खमरिया आजमपुर|खमरिया सानी|खानपुर|खरगपुर|खरसेनी|खिलचीपुर ऐहतमाली|खिलचीपुर मुस्तकिल|खिरका|खिरकटी|खुर्रमपुर|कुल्छा|कुल्छा खुर्द|कुरका|कुरतरा|कुतुबपुर|लभारी|लभेड़ा दुर्गा प्रसाद|लभेड़ा पुरोहित|लखा|लखीमपुर|लालपुर|लोहार नगला|मदनापुर|महिमा नगला|मकरंदपुर ठाकुरान|मण्डनपुर|मड़वा बंशीपुर|मनकरा|मनकरी ऐहतमाली|मनकरी मुस्तकिल|मंसूरगंज|मड़ौली|मसीहाबाद|मसला खेड़ा|मीरापुर|मीरनगर उर्फ नवगवां|मियोरी बुजुर्ग|मीरपुर|मिर्जापुर|मोहम्मदगंज ऐहतमाली|मोहम्मदगंज मुस्तकिल|मोहनपुर|मुबारकपुर|मुगरा देहात|मुर्शिदाबाद|नगरिया कल्याणपुर|नगरिया सादात|नगरिया सोबरनी|नंदगांव|नरफरीदपुर|नरैली रसूलपुर|नरखेड़ा|नथपुरा|नौसना|निर्भुआ|पचतौर|पहाड़पुर|पहूंचा बुजुर्ग ऐहतमाली|पहूंचा बुजुर्ग मुस्तकिल|पहूंचा खुर्द|पैगा नगरी उर्फ नगरिया भगत|पल्था|पंडरी खालसा|पंथरा|पंथरिया|पनवरिया ऐहतमाली|पनवरिया मुस्तकिल|परौरा|परचई|पटवइया|फिदाईपुर|पिपरिया ऐहतमाली|पिपरिया मुस्तकिल|पिपरा मिलक|पिथुपुरा|प्रेमपुर|प्रेवा मोहम्मद अली|रफियाबाद|रघुनाथपुर उर्फ जगदीश|रहपुरा जागीर|रैया नगला|रामपुरा|रास|रसूलिया|रुस्तम नगर|साहब नगर|सहसा|सहोरा|सैदपुर अमीचंद|सैजना|सलेमपुर ऐहतमाली|सलेमपुर मुस्तकिल|संग्रामपुर|संजरपुर|सतुइया पट्टी|सतुइया खास|सेवाज्वालापुर|शाही शहरी|शाहपुर|शमशपुर|शीशगढ़|श्यामपुर|सिधौली|सिहौर|सिलरापुर|सिमरिया|सिमरावा|सिंगरा|सिरोढ़ी अंगदपुर|सिरसा जागीर|सिसौना खेड़ा|सिसौना|सोरहा|सुजातपुर|सुकाली|सुकटिया|सुल्तानपुर|ततारपुर|थिरिया ब्राह्मणान|थिरिया बुजुर्ग|थिरिया कल्याणपुर|थिरिया खेतल|थिरिया ठाकुरान|थिरिया खुर्द|तिहर खेड़ा|तिलमास|तितौली|तुरसापट्टी|उनासी`;
+
+const tehsil = document.getElementById("tehsil");
+const village = document.getElementById("village");
+
+tehsil.addEventListener("change", function(){
+    village.innerHTML = '<option value="">-- गाँव चुनें --</option>';
+
+    let list = [];
+    if(this.value === "आंवला"){
+        list = aonlaVillages.split("|");
+    }else if(this.value === "मीरगंज"){
+        list = meerganjVillages.split("|");
+    }
+
+    village.disabled = list.length === 0;
+
+    list.forEach(function(name){
+        const option = document.createElement("option");
+        option.value = name;
+        option.textContent = name;
+        village.appendChild(option);
+    });
+});
+
+document.getElementById("enquiryForm").addEventListener("submit", function(e){
+    e.preventDefault();
+
+    const method = document.querySelector('input[name="sendMethod"]:checked');
+
+    if(!method){
+        alert("कृपया WhatsApp या Email में से एक विकल्प चुनें।");
+        return;
+    }
+
+    const name = document.getElementById("customerName").value.trim();
+    const phone = document.getElementById("customerPhone").value.trim();
+    const email = document.getElementById("customerEmail").value.trim();
+    const selectedTehsil = tehsil.value;
+    const selectedVillage = village.value;
+    const model = document.getElementById("tractorModel").value;
+    const hp = document.getElementById("tractorHP").value;
+    const condition = document.getElementById("condition").value;
+    const payment = document.getElementById("payment").value;
+    const enquiry = document.getElementById("enquiryType").value;
+    const message = document.getElementById("message").value.trim();
+
+    const text =
+`  YADU TRADERS - CUSTOMER ENQUIRY
+
+👤 ग्राहक का नाम: ${name}
+📞 मोबाइल नंबर: ${phone}
+📧 ग्राहक का Email: ${email}
+📍 तहसील: ${selectedTehsil}
+🏡 गाँव: ${selectedVillage}
+
+🚜 Tractor Model: ${model}
+⚙️ HP: ${hp}
+🆕 स्थिति: ${condition}
+💰 Payment Mode: ${payment}
+📋 Enquiry Type: ${enquiry}
+
+💬 ग्राहक का सवाल:
+${message}
+
+🏢 YADU TRADERS
+Authorized Eicher Tractor Dealer
+Aonla, Bareilly, Uttar Pradesh`;
+
+    if(method.value === "whatsapp"){
+        const url = "https://wa.me/919675677255?text=" + encodeURIComponent(text);
+        window.open(url, "_blank");
+    }else{
+        const subject = "Yadu Traders - Customer Enquiry";
+        const url = "mailto:yogendrakumaryadav575@gmail.com"
+            + "?subject=" + encodeURIComponent(subject)
+            + "&body=" + encodeURIComponent(text);
+
+        window.location.href = url;
+    }
+});
+</script>
+
+</body>
+</html>
